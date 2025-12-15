@@ -1,0 +1,1326 @@
+food,calories,protein,fat,carbs,sodium,sugar
+boiled egg,78,6,5,0.6,62,0.6
+grilled chicken,165,31,3.6,0,74,0
+dal (lentils),230,18,9,25,350,3
+rice (1 cup),206,4,0.4,45,2,0
+chapati,120,3,3,20,150,1
+paneer curry,260,14,20,8,380,3
+salad,50,2,1,9,70,3
+butter chicken,490,35,38,12,700,5
+fish curry,290,28,18,5,400,2
+mutton curry,420,30,35,6,650,2
+chicken biryani,500,25,20,55,850,4
+veg biryani,390,8,10,65,620,5
+fried rice,420,9,14,65,750,4
+pulao,380,8,9,60,680,3
+rajma,240,14,5,35,420,2
+chole,280,15,8,30,450,3
+idli,60,2,0.4,13,120,0
+dosa,168,3,8,22,250,1
+sambar,120,6,3,18,400,2
+uttapam,200,5,6,30,280,2
+poha,180,3,5,30,200,1
+upma,220,6,7,30,260,2
+pav bhaji,400,10,15,55,680,4
+veg sandwich,250,8,6,35,400,3
+paneer tikka,280,20,18,6,450,2
+matar paneer,310,15,22,10,520,3
+aloo paratha,290,7,12,35,350,2
+vegetable curry,210,5,10,20,300,3
+mixed veg,180,6,8,18,320,3
+lau ghonto,140,4,5,20,240,2
+moong dal khichdi,250,10,6,38,320,1
+machher jhol,280,25,15,6,400,1
+cholar dal,270,12,8,35,420,2
+shorshe ilish,330,28,22,5,450,1
+aloo posto,200,4,10,20,380,1
+bhindi fry,180,4,10,15,260,2
+baingan bharta,190,5,10,20,300,3
+beguni,250,4,15,22,360,1
+luchi,160,3,9,17,120,0
+mishti doi,150,5,4,22,80,18
+rasgulla,180,4,7,28,120,22
+sandesh,160,6,8,18,100,16
+kheer,250,7,10,35,180,20
+misti pulao,320,6,8,50,280,4
+dimer dalna,310,17,22,8,420,2
+chicken kosha,400,32,28,6,520,1
+mutton rezala,480,30,35,8,640,1
+ilish bhapa,360,29,25,4,500,1
+daal puri,260,8,10,30,380,2
+panta bhat,180,4,2,35,120,0
+masala dosa,210,4,9,28,320,2
+idiyappam,180,4,3,36,200,0
+ven pongal,250,7,8,35,320,1
+bisibele bath,320,10,9,45,400,3
+curd rice,260,6,8,38,280,4
+lemon rice,220,5,6,32,300,2
+tamarind rice,250,5,8,35,330,3
+samosa,262,5,17,24,300,1
+kachori,320,7,18,35,350,2
+jalebi,300,3,10,50,60,35
+pani puri,180,3,7,25,400,2
+sev puri,210,4,8,30,420,3
+bhel puri,170,4,5,28,250,3
+dahi puri,200,5,7,30,300,4
+vada pav,290,8,14,32,460,2
+bhaji pav,340,10,12,48,500,4
+samosa chaat,320,8,12,40,480,5
+poori sabzi,350,9,14,45,420,2
+dal makhani,310,15,15,25,460,3
+palak paneer,280,12,18,10,420,2
+malai kofta,400,10,28,25,550,4
+navratan korma,370,9,20,30,520,5
+kadai paneer,320,14,22,10,460,3
+butter naan,290,8,11,38,480,1
+garlic naan,270,7,9,40,460,1
+tandoori roti,150,5,2,28,240,0
+rumali roti,120,4,1,23,220,0
+jeera rice,220,5,6,34,280,0
+veg pulao,310,7,9,48,360,3
+paneer butter masala,430,14,30,18,600,4
+aloo gobi,210,5,9,22,350,2
+bhindi masala,190,5,10,18,320,3
+lauki kofta,280,8,16,22,400,3
+methi malai mutter,300,9,18,25,450,3
+gobi manchurian,250,6,10,28,420,4
+veg fried rice,370,8,11,58,640,3
+hakka noodles,400,10,12,60,700,3
+veg momos,180,6,4,28,250,2
+chicken momos,220,12,7,25,280,2
+egg curry,280,15,20,6,360,1
+keema curry,420,28,30,8,550,1
+fish fry,300,26,18,5,420,0
+crab curry,340,30,20,8,500,1
+prawn masala,310,28,18,7,480,1
+chicken stew,280,22,15,6,350,1
+veg stew,190,6,9,20,320,2
+paneer bhurji,280,18,20,6,400,2
+sabudana khichdi,330,5,10,50,340,4
+sheera (sooji halwa),350,6,12,52,180,20
+modak,250,4,10,38,120,16
+spaghetti bolognese,356,25.5,17.3,36.1,322,10
+caesar salad,422,14,21.5,43.4,147,11
+tuna sandwich,506,34.3,24,13.1,762,6
+chocolate brownie,396,9.8,20.9,37.8,369,13
+pancakes,123,17.8,24.7,11.6,421,4
+cheeseburger,434,33.8,17.8,47.3,164,11
+french fries,304,22.9,13.8,10.2,220,15
+grilled salmon,290,13,16.4,29.1,84,5
+beef steak,132,31.1,12.6,30.4,181,9
+vegetable soup,555,24,27.6,31.2,74,2
+chicken soup,330,34.5,16.6,55.7,513,11
+lasagna,277,27.1,14.3,54.8,530,15
+club sandwich,389,19.9,7,15.6,610,4
+omelette,526,31.3,9.3,6.7,587,3
+avocado toast,358,23.2,14.5,43.3,140,15
+banana smoothie,412,33.7,21.2,25.4,169,9
+chicken wrap,115,8.8,2.3,58.3,389,10
+egg fried rice,203,7.7,16.4,44.5,360,11
+beef burger,349,19.7,15.7,17.2,674,2
+mushroom soup,124,28.2,26.5,12.8,362,8
+pizza margherita,248,13.4,14.7,43.4,606,4
+pepperoni pizza,278,18.4,29.9,10.1,276,7
+tacos,294,11.4,7.8,13.7,434,1
+burrito,446,25.2,14.9,19.3,119,8
+quesadilla,595,12.9,15.5,27,272,3
+sushi roll,140,5.7,2,55.9,286,3
+ramen,171,12.1,12.5,62.7,421,11
+udon noodles,285,25.1,8.2,66.9,199,9
+miso soup,494,7.2,2.3,47.8,361,9
+teriyaki chicken,399,10.8,16.1,58.3,717,0
+tofu stir fry,457,9.9,4.3,17.9,229,10
+pasta alfredo,111,19.7,12.2,31.5,223,1
+pasta arrabbiata,189,21.8,3.4,52.8,323,10
+mac and cheese,462,18.8,28.1,26.1,689,7
+grilled cheese sandwich,400,21.8,12.5,65,471,11
+fried chicken,280,32.4,21.6,67.3,389,7
+chicken nuggets,284,32.4,17.7,69.6,691,2
+hot dog,323,17.1,28,59,712,15
+nachos,266,6.4,9.5,18.3,791,8
+donut,410,5.1,22.9,64.8,505,8
+croissant,440,15.8,20.3,28.7,469,2
+bagel with cream cheese,364,30.5,23.4,16,548,2
+waffle,142,11.9,3.6,59,78,14
+apple pie,383,21.9,24.8,33.3,208,7
+muffin,446,7.6,12.9,61.1,497,10
+cupcake,356,27.2,6.5,66.2,80,8
+ice cream,196,31.1,11.4,43.1,262,12
+milkshake,513,25.2,24.3,42.3,380,2
+smoothie bowl,536,12.7,17.4,68.5,360,7
+yogurt parfait,138,28.6,13.6,66,436,2
+veg korma,123,14.2,13,57.9,348,15
+chicken 65,471,31.2,29.5,55.7,721,9
+fish pakora,549,11.3,2.4,65,505,3
+paneer roll,596,11.2,3.9,31.7,135,14
+veg roll,270,33.2,11.6,58.6,606,2
+egg roll,562,34,17.1,64.7,194,8
+chicken roll,202,4.4,11.4,22.7,564,12
+veg chowmein,481,29.5,12.3,31.9,621,7
+egg chowmein,153,33.7,9.3,30.8,132,5
+chicken chowmein,255,9,3,19.2,100,1
+schezwan rice,405,3.3,4.8,69.8,509,10
+veg manchow soup,256,31.8,14.4,52.2,445,11
+veg hot and sour soup,141,18.9,6.6,33.1,441,5
+mutton stew,578,17.3,15.3,36.2,219,13
+veg kurma,168,13.9,27.7,13.1,747,0
+chicken do pyaza,536,26.4,8.2,33.1,253,1
+methi paratha,172,32.5,12.3,51.6,338,9
+palak paratha,600,31.7,4.2,16.5,659,11
+onion paratha,230,25.8,12.7,33.1,191,11
+aloo methi,410,13.9,15.7,36.9,680,9
+gajar halwa,312,15,20.2,18.6,326,7
+mango lassi,314,5.5,18.8,57.5,413,1
+rose milk,428,2.6,22.7,11.8,711,1
+badam milk,364,24.6,19.6,5.4,453,15
+lassi sweet,385,16.9,14.4,13.7,692,11
+lassi salted,321,10.4,13.6,35.9,596,13
+mango shake,534,23,17.3,25.2,176,2
+banana shake,213,6.7,3.2,67.8,56,15
+chocolate shake,490,11.8,19.5,23.3,467,14
+strawberry shake,238,33,26.6,51.4,183,14
+veg cutlet,401,8.2,27.9,14.3,233,7
+chicken cutlet,547,2.7,24.4,61.5,96,3
+egg cutlet,539,8.8,26,53.1,258,7
+bread pakora,107,31.6,13.6,21,400,10
+paneer pakora,275,24.4,18.1,48.3,759,8
+chilli chicken,589,20.1,21,55.2,132,2
+veg chilli,336,12.2,28.6,30.1,483,1
+mushroom curry,121,11.5,5,59.7,794,5
+egg bhurji,502,34.8,10.6,25.1,466,10
+veg kofta,482,30.4,12.9,37.7,614,10
+veg keema,512,24,21.4,27.9,226,10
+chicken keema,170,3.3,1.9,59.8,436,12
+prawns biryani,471,13.8,28.2,13.9,265,10
+egg biryani,293,16.4,24.1,55.5,127,13
+veg fried noodles,168,31,27.6,53.1,550,4
+chicken fried noodles,175,6.8,7.1,37.3,179,7
+veg hakka noodles,298,6.7,17.1,30.6,601,13
+spring roll,204,13.4,1.8,36.3,225,5
+veg momo soup,253,24.7,3.1,65.2,717,13
+paneer momo,524,30.6,2.7,45.8,775,9
+chicken momo soup,465,11.3,8.6,42.2,356,0
+veg schezwan rice,117,19.5,27.9,5.2,474,4
+paneer pulao,263,2.9,24.7,44.3,443,0
+chicken pulao,113,13.1,29.6,56.3,549,10
+fish pulao,223,15.7,16.7,28.6,101,8
+mutton pulao,483,13.7,23.6,23.5,612,12
+corn soup,333,23.4,4.9,20.3,797,3
+sweet corn soup,257,32.2,15.8,54.6,501,1
+tomato soup,462,10.9,19.8,49.3,160,0
+cream of mushroom soup,537,27.2,21.4,26.2,366,8
+cream of tomato soup,371,21.8,17.6,69.7,700,15
+vegetable stew,336,5.1,16.5,39.6,176,1
+paya soup,205,5.2,21.3,37.8,150,5
+dal fry,556,22,20.8,44.4,72,12
+dal tadka,352,13.7,16.7,53.2,658,2
+dal palak,406,14.8,3.9,8.1,799,8
+rajma chawal,209,5,22.4,40.6,221,4
+chole bhature,204,34.7,14,27.2,313,6
+pav sandwich,309,15.2,7.4,42,307,14
+bread omelette,446,12.4,11.9,10.8,759,5
+egg sandwich,195,9.5,29,23.5,487,7
+veg burger,455,13.9,15.8,61.8,188,5
+chicken burger,488,21.8,20.2,48,298,13
+mutton burger,223,6.4,13.3,67.1,368,7
+paneer burger,456,3.5,26.7,67,249,13
+veg pizza,483,29.3,13.3,21.2,517,3
+mushroom pizza,160,5.4,20.8,47.3,623,15
+tandoori chicken,262,14,18.3,21.8,750,9
+grilled paneer,480,3.5,2.1,22.4,234,9
+fish tikka,330,32.9,16.6,66,324,3
+veg kebab,188,9.4,22,29.8,212,6
+chicken kebab,513,25.3,8.1,29.5,665,10
+mutton kebab,307,2.6,19.8,26.8,193,1
+seekh kebab,284,4.2,22.4,23.6,340,15
+shami kebab,185,8.3,12.5,65.1,754,5
+falooda,517,33.8,28.1,63.5,168,0
+kulfi,287,10.2,10.2,14.7,399,10
+gulab jamun,187,3.8,21.2,35.1,764,10
+boondi ladoo,182,16.2,2.6,20.9,266,11
+motichoor ladoo,482,2.6,9.1,47.4,659,13
+barfi,219,32.1,19.1,19.1,156,13
+peda,305,26.9,6.3,31,638,13
+soan papdi,261,17.7,27.6,10.6,219,1
+jalebi rabri,556,24.4,28.4,32.8,463,5
+cham cham,483,3,20.6,50.9,105,6
+roshogolla,117,17.3,11.5,43,636,1
+sandesh mishti,184,9.8,4.3,67,198,12
+patishapta,138,6.7,7.6,13.7,595,10
+nolen gur payesh,129,24.4,21.5,21.9,172,8
+labra curry,249,17.5,8.4,51.9,394,3
+posto bora,112,13,6.1,13.1,617,5
+mochar ghonto,375,5.9,27.3,28.2,490,11
+enchor er dalna,420,30.9,13.4,56.4,750,13
+dhokar dalna,368,17.6,26,45.5,607,6
+begun bhaja,242,23,11.4,33.6,632,14
+doi maach,362,22.6,22.8,60.7,796,2
+chingri malaikari,545,32.6,16.2,33.7,576,5
+mangsho jhol,117,26.4,26.6,30.1,740,5
+sorshe mach,197,8.7,29.9,64.6,365,10
+alur torkari,528,4.7,28.7,34.8,746,6
+tomato chutney,505,6.5,25.4,25.6,689,14
+kacha aam chutney,106,10,1.9,17.2,239,3
+mango pickle,302,25.1,18,24.6,393,6
+lime pickle,123,32.2,7,22.9,579,9
+mixed pickle,359,2.8,6.9,44.2,551,5
+aloo tikki,104,14.8,3.1,29.5,213,14
+ragda patties,119,26.1,26.6,52.8,619,8
+dahi vada,593,21,1,34.1,589,3
+kathi roll,474,19.6,7.5,12.6,443,3
+veg frankie,111,8.3,10.7,46.1,162,1
+chicken frankie,295,6.4,8.9,23.9,500,6
+chicken tikka roll,283,34.6,26,38.2,89,3
+mutton roll,439,25.2,24.3,32.9,157,8
+veg sandwich grill,127,10.8,14.4,12.6,288,5
+paneer sandwich grill,303,14.1,4.8,6.8,742,7
+egg dosa,397,27.3,29.4,39,237,0
+cheese dosa,283,4.1,29.5,35.5,216,2
+mysore masala dosa,566,5,24,45.3,127,15
+rava dosa,522,10.2,26.7,42.8,189,3
+neer dosa,138,15,26.7,30.5,700,8
+pesarattu,254,25.6,27.8,32.9,410,7
+uttappam mix veg,453,31.3,16.3,9,334,6
+ragi dosa,199,17,7.9,49.2,675,6
+wheat dosa,580,4.4,19.4,38.5,639,13
+paneer uttappam,369,3.7,9.1,46.7,682,2
+mango rice,359,16.3,14.9,21.8,308,1
+coconut rice,474,23.5,4.3,58.2,666,6
+curd rice south,550,34.6,22.2,61.3,142,10
+bisi bele bath,573,16.8,24.2,49.6,307,3
+lemon sevai,337,15.6,23.5,57.4,186,7
+idiyappam coconut milk,562,13.4,24.8,50.9,66,3
+appam stew,527,15.7,28.9,65,246,12
+puttu kadala,444,19.5,1.8,42.1,232,15
+kadala curry,470,11.3,30,56.1,541,3
+chicken curry Kerala,378,25.5,14.5,24,737,4
+meen curry,288,6.5,21.8,8.1,200,14
+beef roast,349,22.6,11.4,13.3,595,3
+kerala parotta,133,13.6,27.5,10,417,13
+egg roast,172,27.3,29.1,6.9,114,4
+veg stew Kerala,455,3.1,5.3,31.8,557,0
+chicken stew Kerala,221,25.2,17.1,17.6,445,6
+avial,199,4.7,16.5,30.1,428,7
+thoran,382,7.5,6.3,43.7,572,0
+olan,250,27.8,18.9,36.7,278,2
+erissery,492,31.2,5.6,42.6,486,1
+pachadi,107,21.3,22.7,45.3,167,14
+payasam,342,2.7,22.2,31.6,798,10
+palada payasam,156,17.8,26.3,15.5,619,14
+ada pradhaman,354,6.1,11.2,40.5,699,2
+unniyappam,432,23.2,21.6,62.9,800,2
+pasta grilled,616,5.7,13.2,60.9,566,15.3
+veg sandwich grilled,511,7.4,7.7,5.5,77,1.5
+pancake masala,440,14.4,14.3,17.2,88,0.2
+biryani with gravy,384,27.1,16.5,38,134,11
+aloo gobi masala,193,19.4,10.1,14.6,68,12.1
+fish curry butter style,177,21.9,14,8.1,831,0.2
+upma with gravy,501,15,8,4.7,741,10.6
+ladoo,700,32.6,22.6,57.9,155,7.8
+pav bhaji masala,103,24.3,2.2,31.4,256,18.6
+rasgulla spicy,254,4.6,15,79.2,395,16.4
+french fries with rice,275,38.4,3.8,67.2,730,3.4
+chole,475,21,28.6,27.2,691,3.8
+chapati curry,454,37.6,4.7,18.7,415,6.5
+dal fry grilled,719,13.3,13.9,37.8,117,13.2
+upma roasted,94,3.6,8,25.5,663,10
+samosa curry,632,7.7,33.6,48.8,696,13.9
+french fries with gravy,390,7.8,26.8,55.6,732,9.6
+veg fried rice,673,36.6,16,41.9,809,4.6
+ramen,288,1.8,26.7,11.7,292,14.8
+croissant spicy,684,4.1,5.2,40.9,256,3
+chapati,293,37,21.1,75.8,806,17.5
+poha butter style,375,26.1,26.7,42.6,474,13
+uttapam,284,34,11.9,20.9,602,1.1
+salad spicy,753,28.2,8.2,70.1,583,6.4
+ladoo,116,34.9,2.9,17,699,19.8
+chapati with gravy,143,7.8,19.4,64,259,4.7
+dosa grilled,792,19.2,6.2,17.4,484,3.5
+aloo gobi butter style,342,23.5,33.9,17.7,850,9.6
+rasgulla grilled,436,7.5,15.7,41.4,802,8.7
+rajma masala,70,30.7,15.2,8.5,357,11.9
+rajma curry,794,7.9,13.6,25.9,340,7.5
+steak masala,123,14,25.2,17.3,244,0.1
+noodles roasted,553,16.8,14.8,32.8,810,7.5
+pasta butter style,706,39.5,3,71,177,7.7
+lasagna with gravy,248,30.8,33.5,62.2,819,14.4
+noodles masala,700,27.9,24.5,52.8,484,14.7
+aloo gobi masala,85,36.9,13,57.1,78,13.9
+omelette with gravy,317,24.6,33.1,13.5,303,12
+salad with gravy,62,5.6,3.7,57.5,443,8
+ramen with rice,580,36.5,30.7,14.9,487,5.1
+pav bhaji curry,595,26.7,13.7,26,471,15
+cheesecake with rice,161,25.8,27.3,28.9,196,5.4
+chapati grilled,765,13,34.6,65.7,51,1.9
+hot dog grilled,587,17.3,10.4,35.6,230,7.5
+waffle with gravy,252,20,17.8,10.6,630,16.3
+fish curry spicy,110,30.2,28.4,17,468,8.8
+grilled fish with rice,701,7.5,10.6,31.5,333,1.3
+chicken curry spicy,539,19.9,26.7,2.7,322,15
+dal fry,149,9.2,27.8,31.3,582,19.7
+croissant butter style,547,19.5,12.1,35.5,429,13.6
+veg fried rice roasted,295,37.7,23.4,31.5,108,19.5
+veg fried rice with rice,53,18.8,24.6,58.6,192,0.5
+biryani curry,336,38.1,26.4,21.4,512,12.4
+salad masala,577,17.1,7,78.9,882,6.4
+fried rice roasted,96,38.8,25.9,54.9,289,12.1
+sandesh with rice,406,17.7,32.6,74.6,724,17.1
+samosa grilled,350,24.7,25.1,69.8,635,15.7
+waffle curry,82,6,28,25.5,739,19.9
+pizza with gravy,506,38.2,17.1,44.2,299,4.2
+croissant with rice,158,18,25.2,14.5,384,18.1
+hot dog butter style,275,29,23.5,76.2,736,2.5
+poha curry,698,29.3,3.6,56,279,18.6
+hot dog with rice,709,14.4,31.9,60,792,7.6
+omelette curry,497,32.5,8.2,11,139,2.2
+veg fried rice spicy,168,23.3,4.9,26.4,439,11.5
+dal fry butter style,113,24,7.1,32.3,483,6.4
+rasgulla with gravy,582,26.9,20.9,10.3,59,10.8
+pizza roasted,198,32.8,10.7,19.1,746,9.1
+steak butter style,199,30.1,29.8,66.6,85,12
+pav bhaji curry,755,5.8,34.9,57.1,539,12.6
+chapati masala,348,28.5,13.5,78.5,391,3.1
+waffle spicy,800,37.4,8.3,59.4,844,3.6
+pasta grilled,356,39.4,23.2,68.2,72,11
+veg fried rice grilled,744,19.5,12.5,32.5,123,10.6
+uttapam butter style,763,37,24.7,44.7,149,2.6
+croissant,776,12.9,23.1,47,502,13.9
+uttapam with gravy,264,9.5,26.3,59.4,59,7.2
+lasagna with rice,744,31.6,30.1,31.4,487,13.6
+chole,148,14.9,16.8,75.7,170,19.6
+omelette roasted,657,17.9,5.6,58.4,300,0.7
+aloo gobi grilled,550,12.8,21.1,15.5,813,7.5
+pancake with rice,524,34.7,22.9,23.5,718,8.9
+dal fry with rice,169,4.2,17.4,54.2,571,4.5
+ramen masala,330,28.1,3.8,48.2,443,9.7
+omelette grilled,355,23.3,3.9,7,864,10.8
+sandesh,453,22.7,19,65.4,550,1.3
+ramen curry,780,32.9,23,60.8,262,19.3
+biryani with gravy,663,28.1,0.7,36.9,371,2.5
+poha spicy,718,7.3,19.9,68.4,85,1.7
+biryani curry,355,15.2,19.3,35,723,0
+pav bhaji,581,36.3,10.6,43.7,193,11.5
+pancake roasted,585,36.5,34.9,49.3,572,4.2
+samosa,292,2.4,5.4,68.8,270,19.1
+steak curry,271,24.1,10.1,58.9,482,1.5
+palak paneer butter style,440,26.3,6.1,37.6,310,13.5
+pancake with gravy,598,8.9,22.2,23,698,13.9
+mutton curry roasted,627,26.6,28.8,49.2,479,16.4
+veg sandwich grilled,438,2,21.3,8,177,10.6
+french fries curry,466,3.6,22.6,30.3,391,15.6
+rajma spicy,330,1.4,13.5,77.6,437,19
+chocolate cake with rice,229,21.5,30.7,47.9,876,9.8
+sushi roasted,767,23.3,10.2,23.1,151,17.9
+chole roasted,448,8,28.3,54.9,857,10.6
+steak grilled,538,24.1,9.4,55.6,780,3.1
+poha with gravy,437,23.1,9.7,73.6,704,19.5
+waffle spicy,744,24.7,24.9,16.3,412,16
+noodles butter style,332,38.2,18.5,58,883,4.6
+fried rice with rice,362,16.9,11.3,9,131,1.5
+aloo gobi with rice,219,23.4,3.4,24.3,554,16.2
+dal fry grilled,743,20.8,25.7,39.4,577,13.7
+french fries curry,764,5.9,1,16.8,813,0.1
+halwa curry,403,10.5,26,76.2,893,20
+sushi,671,18.5,6.3,74.6,832,10.5
+paratha with gravy,126,15.3,5.1,29.6,102,8.5
+gulab jamun with gravy,432,38.8,12.2,55,602,17
+biryani butter style,356,19.8,9.6,2.2,696,11.4
+chapati butter style,708,21.1,31.3,75,682,17
+paneer butter masala roasted,56,25,11.8,29.6,55,7
+cheesecake with gravy,461,14.8,4,40.4,136,10.6
+rajma grilled,176,36.6,0.7,62,306,4.5
+sandesh roasted,356,15.2,31.3,43.8,325,2.2
+ladoo masala,215,6.5,26.3,2.5,776,4
+mutton curry butter style,91,6.2,15,27.8,82,3.2
+mutton curry masala,731,39.3,4.6,40.1,557,16
+waffle with gravy,382,30.3,27.4,33.2,793,18.5
+spring roll grilled,184,5.3,4.2,3.6,209,6.9
+dal fry spicy,103,27.5,12.3,78.2,805,0.2
+burger butter style,338,20,26.8,21.3,206,14.6
+fish curry spicy,337,30.9,30.3,79.6,303,13.3
+halwa spicy,535,28.6,28.4,56.7,564,12.2
+mutton curry with gravy,284,5.7,14.3,23.4,246,18.6
+halwa,681,8.8,30.3,31.7,587,6.1
+fried rice spicy,277,14.1,17,41.8,709,1
+biryani butter style,422,11.9,12.6,34.6,377,17.9
+fish curry,50,3,26.2,18.5,533,5.6
+steak with rice,491,8.2,33.2,30.4,361,2.2
+salad,749,22.5,30.2,27.8,809,16.2
+donut curry,669,15.5,22.9,18.4,443,1.7
+samosa with gravy,694,30,4.7,47.8,720,16.3
+mutton curry masala,151,3.9,19.4,28.7,792,9.5
+croissant spicy,596,29.1,2,17,613,14.2
+croissant curry,405,35.9,16,58,496,1.4
+kheer curry,565,31.8,6.3,23.4,182,5.8
+lasagna,760,8.4,28.6,40.6,595,17.4
+idli with gravy,498,30.3,13.8,62.8,460,12.1
+chapati with gravy,53,7.2,8,56.3,859,10.3
+noodles curry,315,12.8,8.1,57.2,615,2.4
+paratha,596,10.3,1.8,13.6,334,18.5
+upma,707,39.2,34.6,18.4,168,0
+vada pav roasted,382,4.2,24.8,44.8,789,2.7
+grilled fish butter style,382,39.4,22.1,2.8,414,4.4
+upma with gravy,312,38.9,19,78.3,846,18.8
+ramen with rice,789,30.1,13.7,53,691,12.7
+burrito spicy,502,9.6,9.8,47.4,877,17.2
+sandesh with gravy,506,10,25.6,30.8,540,1.9
+fish curry masala,239,32.8,6.6,46.4,796,3.6
+uttapam,367,7.4,6.6,32.7,672,3.8
+rajma with rice,486,10.6,31.9,77.7,152,14.5
+poha,667,4.9,13.7,10.6,63,15.3
+omelette,185,10.7,3.4,13.1,692,12
+chocolate cake,158,22.2,28.7,68.5,137,4
+burger masala,217,13,17,21,606,13.8
+fried rice curry,176,1.8,2,44.5,155,10.2
+kheer with gravy,51,36.6,1.3,35.3,200,7.1
+uttapam spicy,750,16,31,66.2,165,9.8
+biryani spicy,154,38.3,10.2,8,391,2.4
+dosa,669,6.9,15.3,28.1,235,13.6
+rajma butter style,689,32.9,12.5,10.1,561,13.2
+palak paneer with rice,52,34.6,34.2,62.7,200,6.4
+gulab jamun masala,788,32.1,34.2,65.5,165,11.6
+cheesecake butter style,198,4.5,34.8,16.2,444,7.1
+pasta grilled,542,28,14.8,63.9,391,2.8
+omelette spicy,442,17.3,17.7,43.6,595,10.7
+paratha grilled,135,23.7,15.1,47.1,760,16.2
+paratha with rice,290,15.1,7.5,68.3,421,11.2
+poha with rice,111,36.5,12.9,68.2,847,16.4
+uttapam masala,197,33.6,19.5,74.6,481,4.8
+spring roll spicy,107,30.1,4.5,56.3,196,7.5
+chicken curry grilled,430,3.1,4.2,47.4,538,16.7
+chole,200,15.2,3.2,8,632,16.6
+kheer with gravy,236,19.3,5.3,43.1,356,9.4
+cheesecake roasted,504,31.5,24.5,24.4,209,1.2
+omelette,668,30.3,17.9,2.8,483,13.6
+pizza curry,778,33.4,32.2,41.1,776,4.5
+chole butter style,144,21.3,34.2,11.8,266,8
+paneer butter masala spicy,451,8.2,26.2,45.6,129,16.3
+pizza masala,370,26.5,14.5,31.7,105,16.1
+omelette grilled,249,11.5,4.1,30.3,847,16.9
+chicken curry spicy,338,7.3,4.2,18.5,61,15.1
+pav bhaji spicy,614,8.9,32.6,20.7,137,19.5
+lasagna,627,39.5,17.2,5.7,145,18.9
+dal fry roasted,339,38.4,17.8,26.5,450,14.5
+poha with rice,389,16.9,26.1,9.9,876,15.5
+chicken curry grilled,538,23.9,29.9,24.6,205,13.6
+dosa with rice,785,10,7.9,55.2,194,15.4
+chole curry,578,39.7,21.5,42.8,837,6.8
+chocolate cake with gravy,397,12.3,22,75.3,90,17.8
+hot dog grilled,294,9.1,21.6,7.8,206,11.3
+pasta with rice,65,6.6,30.5,44.7,866,15.6
+dosa masala,146,18.7,6.4,25.1,119,5.6
+rasgulla roasted,141,3.8,25,37.9,534,19.6
+croissant masala,715,37,32.9,77.8,549,0.8
+uttapam grilled,468,34.4,32.1,12.1,425,10.2
+grilled fish roasted,432,4.3,14.8,37.1,748,0.9
+omelette,300,28.3,19.8,14.1,157,5.8
+chole grilled,124,9.7,30.7,54.2,407,9.3
+omelette curry,526,5.3,6.7,10.5,456,15.4
+mutton curry grilled,386,3.5,12.3,49.1,267,14
+burger with rice,335,18.7,19.3,76,199,12.8
+veg sandwich,665,31.2,2.7,65.1,858,8.6
+burger spicy,105,9.2,1.3,61.2,483,5.4
+fried rice with gravy,135,6.5,9.9,8.4,779,9
+kheer curry,269,27.1,9.5,66.8,144,17.9
+halwa roasted,354,7.4,12.6,34.7,536,10.7
+chocolate cake with gravy,763,18,32,46.5,892,0.2
+chocolate cake spicy,129,29.2,20.5,13.3,730,19.7
+cheesecake roasted,64,6.9,16.3,13.5,374,2.3
+french fries grilled,319,21.3,0.6,37.1,178,12.7
+fried rice with rice,87,9.5,34.3,34.8,609,15.5
+steak grilled,271,14.6,33.4,77.8,640,19.1
+rasgulla roasted,66,12.8,11.1,65.9,177,14
+omelette masala,473,17,12.7,44.3,585,19.5
+veg fried rice with rice,230,18.9,13.4,45.1,216,10.9
+gulab jamun butter style,725,27.9,15.6,24.1,685,18.8
+samosa with rice,156,4.5,1.1,74.7,156,9.9
+croissant curry,152,25.7,17.9,64.9,733,5.8
+kheer spicy,278,31.3,19.5,10.9,530,19
+vada pav masala,472,36.4,22.7,63.2,455,0.2
+rasgulla spicy,569,12.1,30.8,22.6,864,18.2
+french fries spicy,54,36.1,14.8,3.2,207,15.8
+spring roll curry,664,13.4,6.4,46.6,490,4.8
+sandesh spicy,681,26.1,29.1,64.5,641,8.6
+fried rice grilled,795,7.8,31.7,42.3,497,4.6
+waffle with gravy,566,5.6,20.4,32.6,830,12.5
+palak paneer curry,212,38,7.5,9.3,497,0.2
+hot dog with gravy,78,25.1,19.3,77.8,635,7.6
+donut with gravy,514,25.7,27.3,16.6,718,18
+pav bhaji spicy,598,33.8,25.6,65,437,15.4
+salad,331,4.2,5.5,3.8,643,17.3
+biryani masala,660,5.8,5.4,22.4,234,1.9
+pasta roasted,262,16.2,17.4,3.7,125,9.7
+fried rice with rice,265,27.8,13.4,26.5,511,16.2
+fish curry butter style,60,36.2,23.3,51.2,82,2.3
+veg fried rice roasted,545,39.8,21.2,2.4,584,14.8
+biryani spicy,670,2.2,1.3,41.9,206,4.3
+rasgulla with rice,272,2.2,5.3,8.5,758,18.8
+upma butter style,543,8.8,3.7,57.2,717,5.9
+donut masala,496,21,14.3,17.1,227,4
+waffle butter style,452,5,27.9,47.8,219,15.9
+cheesecake masala,493,35.4,15.1,60.3,885,6.4
+samosa grilled,489,8.8,12.7,72,889,1.3
+chole,573,10.9,14.6,49.1,710,19
+sushi roasted,457,2.2,6.7,27.2,859,3.7
+aloo gobi with rice,270,26.6,13.3,62.8,175,0.2
+pancake,784,13.8,16.6,64,288,11.2
+gulab jamun butter style,666,9.3,8,45.8,783,12.2
+caesar salad with rice,637,35.8,15.1,61,375,16.3
+mutton curry spicy,100,32.3,17.7,79.2,481,2.4
+ladoo with gravy,665,13.7,13.7,47,341,0.4
+chocolate cake,522,12.1,29.5,33.4,596,18.4
+veg pulao roasted,710,1.6,16.7,66.7,475,14.5
+upma roasted,404,16.6,19.7,26.4,677,0.9
+pav bhaji masala,555,34.1,33.9,11.5,432,18.8
+samosa,279,2.9,0.9,10.2,380,17.2
+cheesecake grilled,281,7.6,7.1,72.4,427,16.3
+taco,754,34.9,9.5,63.2,163,1
+pav bhaji with rice,320,13.8,21.6,65.4,326,14
+poha masala,172,5.9,30.2,60.7,473,12.7
+salad with rice,584,21.6,20.4,53.6,337,6.4
+cheesecake masala,281,4.6,26.9,57.5,411,11.2
+aloo gobi spicy,761,4,34,6.7,63,13.4
+pizza grilled,242,20,12.2,65.5,829,10.6
+veg sandwich butter style,775,18.7,5.8,41.4,183,4.4
+rasgulla grilled,513,34.8,18.2,62.8,242,1.4
+halwa with gravy,752,13,30.5,52.6,200,9.2
+samosa with rice,296,1.6,16.4,22.8,537,13.2
+ladoo roasted,321,5.6,19.5,29.6,267,3
+noodles grilled,570,14,15.7,30.8,100,13
+cheesecake grilled,248,12.5,14.4,48.3,592,12.1
+sushi grilled,161,27.6,22.8,76.8,274,2.3
+veg pulao butter style,294,3.6,4,19.7,685,14
+sandesh grilled,452,5,25.8,70.6,324,9.9
+chole spicy,405,25.8,24.9,24.5,53,1.9
+noodles masala,362,34.2,24.2,15.3,747,1.4
+fish curry roasted,516,6.5,0.9,39,392,0.4
+palak paneer with rice,224,27.5,29.9,48.3,535,11.7
+pasta spicy,533,5.3,28.8,46.2,347,16.7
+sushi curry,221,30.4,27.2,9.8,873,14.7
+ladoo masala,409,39.6,9.4,39.9,423,9.2
+spring roll roasted,358,28.7,31.3,62.4,660,9.7
+upma curry,795,26,5.6,34,275,13.2
+rajma roasted,559,2.2,20.4,56.3,491,7.2
+donut with rice,248,36.9,13.5,10.4,330,17.5
+french fries curry,510,39.5,30.7,15.6,745,7
+veg fried rice grilled,653,17.3,34.8,26.1,92,11.6
+pancake roasted,677,5.8,27.9,46.2,861,15.8
+uttapam with rice,58,20.5,24.2,38.4,203,10.5
+uttapam curry,730,7.3,17.3,7,351,0.3
+veg pulao spicy,339,33.2,4.8,40.1,55,8.6
+salad,101,10.8,12.6,24.1,564,13.3
+hot dog curry,208,38.2,25.1,13.1,800,3.9
+ramen with rice,347,9.5,16.8,29.7,881,13.6
+gulab jamun grilled,458,38.7,3.9,22.4,359,11.9
+fish curry grilled,745,35.2,28.3,12.9,836,4
+poha grilled,617,8.8,11,25.2,693,9.2
+fish curry grilled,497,4.7,18.7,56.1,565,18.7
+waffle roasted,529,14.8,16.6,77,522,0.6
+burrito,481,4.4,5.4,72.7,855,4.9
+noodles roasted,180,25.2,31.5,70.5,104,15.1
+sandesh with gravy,462,27.1,16.5,61.5,580,9.2
+paneer butter masala with rice,106,11.5,34.5,10.3,658,1.9
+uttapam masala,757,13.9,2.6,59.8,740,10.2
+waffle,768,9,5.5,59.8,557,2.7
+french fries with gravy,358,25.5,25.3,75,874,9.7
+pancake spicy,167,3.6,5.8,70.6,582,1.9
+chapati with rice,535,2,18,32.5,174,6
+burger with gravy,290,33.8,19.4,66.1,747,8.8
+salad with rice,492,6.7,1.2,13.1,812,13.1
+chole curry,766,22.3,16.9,24.6,733,2
+ramen masala,426,27,14,56.4,159,9.3
+spring roll grilled,201,2.1,16.3,46,61,11.6
+veg pulao masala,93,36.4,12.7,12.9,790,9.2
+dal fry with gravy,416,20.5,30.2,18.4,773,10.5
+noodles with rice,228,26.6,12.6,58.1,397,9.2
+chocolate cake with gravy,335,31.6,23.2,74,119,18.3
+omelette masala,435,38.5,21.4,16.1,775,18.5
+hot dog curry,315,6,11.7,76.5,406,11.7
+sandesh with rice,96,2.2,25.8,20.1,731,2.1
+french fries masala,381,30.6,34.4,65.1,800,15.9
+samosa with gravy,795,35.8,26.6,34.8,115,1.2
+palak paneer with rice,88,34,3,61.5,671,12.6
+chicken curry with gravy,378,5.2,16,12.4,702,11.5
+mutton curry spicy,308,20.2,23.9,19.6,809,3.2
+spring roll curry,246,4.4,1.3,76.9,148,4.1
+caesar salad with gravy,55,15,14.6,44.6,123,6.8
+french fries curry,558,8.4,7.7,66.6,562,7
+grilled fish curry,191,32.3,15.6,50.8,122,11.4
+poha curry,355,4.9,17.7,6,603,6.6
+paratha butter style,307,16.2,12.8,70.1,211,19.4
+idli curry,639,10.4,18.4,49.7,369,8
+paneer butter masala curry,764,35.8,20.6,75.1,319,13.1
+veg pulao roasted,481,11.2,12,61.6,192,4.1
+spring roll roasted,729,36.6,2.7,40.5,874,19
+grilled fish,404,39.3,33.3,48.7,677,18.6
+burrito masala,182,11.5,1.9,4.8,569,4.5
+vada pav grilled,539,12.8,29.8,77.8,71,18.6
+chicken curry spicy,597,24.7,13.6,55.3,68,11
+paneer butter masala grilled,436,28.1,15.3,35.3,191,2.3
+biryani roasted,410,8.6,15.6,6.5,287,1.8
+dal fry spicy,472,30.2,31.1,63.9,631,0.9
+caesar salad,787,10.7,2.5,6.4,499,3.6
+veg pulao roasted,408,24.5,31.2,79.9,182,12.1
+burger with rice,722,4,9.1,44.4,556,14.1
+spring roll roasted,275,18.3,10.9,30.6,614,5.9
+omelette spicy,589,35.8,11.5,44.2,156,1.1
+kheer masala,336,4.1,32,67.6,583,4.6
+donut curry,265,5.8,25.5,63.5,86,19.6
+pancake masala,715,30.8,33.4,3.7,84,5.4
+ramen grilled,357,33.3,3.4,23.8,674,7.7
+chicken curry grilled,443,18.3,8.2,31.6,725,8.6
+paneer butter masala butter style,82,22.1,12.5,4,673,15.1
+veg fried rice butter style,655,9.4,1.4,58.6,686,8.7
+halwa,161,22.6,33.4,74.7,344,17.2
+taco masala,484,23.3,20.1,42.5,216,19.2
+pizza spicy,185,36.4,10.2,55.2,330,1.7
+aloo gobi curry,352,14.2,14.1,50,420,5.4
+palak paneer,177,13,23.3,67.2,233,8.9
+chicken curry masala,59,19.2,33.8,39.5,619,4.4
+paneer butter masala with rice,333,36,19.5,76.4,501,3.6
+hot dog butter style,315,34.9,4.9,51.2,200,17.4
+omelette,288,5.5,1.8,55.4,500,11.6
+veg pulao curry,784,9.9,33.3,79.4,313,0.3
+vada pav curry,785,2.7,8.6,10.5,569,8.9
+noodles with rice,292,9,20.2,66.7,747,8.3
+omelette grilled,339,6.6,11.8,63.5,393,19.5
+omelette roasted,531,37.8,10.6,4.4,427,0.9
+rajma,158,24.8,28.4,41.8,849,14.8
+chocolate cake roasted,270,15.8,20.6,53.3,203,7.6
+omelette with rice,129,38.4,34.7,46.1,638,12.6
+cheesecake grilled,601,29.6,29.7,43.2,102,12.1
+salad curry,582,18.2,9.8,67.2,350,18.2
+veg fried rice spicy,420,10,11.4,77.8,759,4.8
+cheesecake grilled,420,4.1,19.8,8,420,13.1
+steak spicy,509,31.7,8.4,66.6,178,18.5
+aloo gobi grilled,740,23.8,5.3,22.3,343,6.8
+biryani with rice,468,17.4,34.4,46.9,697,17.6
+mutton curry with gravy,514,1.6,4.7,22.5,617,14.2
+burger with rice,179,34.9,29.3,3.9,220,19.8
+poha curry,592,36.8,31.7,29.6,461,13.9
+aloo gobi butter style,171,14.1,29,28.3,673,12.3
+cheesecake,125,29.8,12.7,37,468,12.6
+donut grilled,346,30.5,24.7,59.2,791,15.3
+spring roll curry,135,6.9,0.8,48.3,740,13
+gulab jamun roasted,499,7.9,25.4,23.8,841,1.9
+pav bhaji masala,399,2.9,18.4,43,570,16.9
+halwa butter style,380,16,26.6,76.4,92,16.3
+donut spicy,490,21.2,20.3,50,151,6.9
+chole with rice,344,11.7,15.6,71.1,345,18.8
+palak paneer with rice,287,27,5.4,18.1,570,15.1
+chicken curry,602,22,7.2,40.1,892,0.5
+chapati butter style,634,17.6,15.8,11.8,514,5.9
+biryani with rice,505,35.7,17.5,8.8,190,19.9
+cheesecake with rice,412,32.3,26.2,19.4,126,6.5
+noodles roasted,332,18.7,25.9,54.4,125,14.1
+veg sandwich,493,4.9,24.8,42.7,244,16.8
+salad,699,25.5,9,47.7,275,13.5
+palak paneer masala,205,19.9,7,40.7,184,4
+dosa curry,790,30.2,0.6,7.2,621,12.2
+waffle with gravy,89,17.3,9.6,31.7,647,4.7
+vada pav masala,593,26.6,6.7,25.4,287,17.5
+salad masala,551,32.1,14,29.9,542,5.9
+paratha with rice,344,17.4,15.9,21.3,485,2.3
+pizza roasted,726,5.4,24.5,57,842,17.6
+caesar salad masala,665,17.1,8.6,24.7,569,4.3
+chocolate cake grilled,112,22.9,11.7,54.6,471,7.8
+ladoo grilled,458,11.2,2.4,39.9,274,6.8
+spring roll,365,18.5,8.1,70.3,598,4.1
+fried rice with rice,678,24.8,5,44.1,789,0.4
+gulab jamun with rice,771,14,12.7,61.7,114,13.1
+sushi spicy,420,21.9,34.5,67.4,455,17.2
+paratha butter style,215,36.5,11.9,18.8,800,5
+dal fry,70,30.4,18.7,41.1,860,9.7
+chole butter style,358,1.9,22.3,55.7,84,5.4
+biryani grilled,721,16.6,28.7,70.4,136,1.5
+noodles grilled,70,1.6,29.1,49.2,205,1.9
+ramen grilled,248,33.4,30.1,63.2,485,10.2
+chicken curry butter style,330,18.9,3.9,77.6,640,9.4
+uttapam grilled,145,9.7,14.5,23.7,341,18.2
+taco curry,300,15.9,34.8,58.7,431,15.3
+waffle with rice,513,9.7,34.1,33,287,8.9
+burger with rice,708,13.1,5.5,51.1,135,1.9
+chole spicy,551,24.1,3.4,33.4,534,10.5
+lasagna spicy,110,30.9,9.2,26.3,395,16.7
+veg pulao roasted,755,23,14.5,2.4,756,4.2
+burrito masala,608,20.5,33.6,20.4,522,14.2
+noodles curry,800,4.2,4.1,56.5,434,2.5
+dal fry with gravy,582,30.2,6.2,36.1,166,0.8
+halwa masala,224,25.4,18.6,12.9,610,8.4
+dal fry butter style,170,18,10.7,73.9,742,5.4
+veg sandwich roasted,627,26.4,5.4,42.8,259,16.1
+waffle roasted,581,24.6,16.8,18.4,388,18.5
+cheesecake with gravy,218,21.5,29.1,2.8,476,3.6
+burger with rice,55,13.2,7,56.1,600,9.2
+samosa,689,19.3,5.9,29.3,622,17.7
+vada pav,247,11.7,28.8,69.7,648,14.6
+rasgulla grilled,310,22.9,22.6,17.8,656,3
+cheesecake spicy,336,8,19.9,11.9,584,11.7
+hot dog grilled,388,23.5,29.9,49.2,876,14.7
+grilled fish masala,264,7.6,27.5,79.1,143,18.6
+grilled fish with gravy,196,7.4,30.7,27.2,103,2.7
+caesar salad masala,485,26.9,11.8,41,170,4.8
+sandesh grilled,444,28.5,12.7,67.4,374,10.6
+steak spicy,220,37.9,29.3,57.5,497,11.2
+pasta butter style,751,5.7,31.5,52.9,232,0.5
+rasgulla masala,736,14.5,15.1,50.1,245,7.6
+fish curry,250,18.2,18.6,2.4,367,6.6
+rasgulla butter style,564,36.9,21.4,4.6,331,12.8
+sandesh,762,28.5,10,6.5,635,16.5
+waffle masala,672,25.7,17.4,38.9,713,15
+caesar salad with rice,89,15.4,21.6,57.6,772,14.7
+poha with rice,479,33.5,4.6,36.6,777,1.2
+samosa curry,334,39.4,7.2,49.9,67,6.7
+french fries roasted,776,7.6,34.5,58.3,425,10.3
+salad grilled,476,33.7,23.6,7.1,894,15.2
+rajma butter style,135,7.7,2,49.5,755,10.1
+fish curry,368,11.7,12.6,28.6,631,16.7
+dosa masala,140,5.5,3.6,58.9,240,6.4
+fried rice,223,31.8,8,31.2,133,17.5
+aloo gobi butter style,747,26.1,31.6,16.9,823,14.8
+pav bhaji,438,28.5,6.6,13,373,8.3
+mutton curry butter style,254,7.9,10.7,56.4,320,1.8
+vada pav roasted,407,31.1,18.5,66.7,753,16.6
+veg pulao grilled,209,22,7.8,56.8,405,12.9
+french fries butter style,262,14.3,33.9,45,810,15.9
+dosa curry,265,11.1,16.6,4.5,168,10.3
+fried rice with gravy,536,6.5,20.7,31,436,13.2
+veg pulao roasted,768,5.1,12.9,72.3,212,8.4
+veg fried rice roasted,713,36.2,7,29.9,216,9.3
+fish curry,499,32.6,16.2,46.9,495,14.6
+burger spicy,308,29.2,21.2,39.6,460,6
+paratha curry,160,17.4,27.2,76.4,460,11.9
+chole curry,220,37,31.1,77.3,586,4
+lasagna with gravy,183,26.9,27.7,6.2,142,6.2
+hot dog with gravy,404,18.9,6.2,2.1,201,4
+fish curry butter style,364,4.1,8.6,17.9,142,14.5
+rajma curry,433,1.2,6,9.8,613,13.7
+pancake spicy,533,27.1,29.2,57.1,831,18.3
+gulab jamun with gravy,375,30.8,5.1,62.3,339,16.4
+cheesecake grilled,661,16.4,3,40.1,808,19.4
+chicken curry spicy,673,7.9,8.6,30.3,563,16.5
+grilled fish grilled,129,26.2,5.3,16.7,266,6
+dosa roasted,443,26.5,15.2,24.2,446,13.5
+burger,317,38.4,15,14.8,748,10.3
+samosa masala,134,14.5,25.8,53.2,464,16.1
+dal fry with gravy,376,6,18,55.5,61,9.7
+salad grilled,482,31.1,11,22.2,699,2.3
+caesar salad masala,564,15.5,16.8,28.1,597,19.4
+biryani with gravy,484,21.7,13.7,54.6,203,0.1
+waffle butter style,252,21.1,21.7,70,495,1
+uttapam,174,34.8,16.4,5.9,663,13.7
+palak paneer grilled,395,27.3,27,3.8,323,3.6
+vada pav grilled,67,18.4,10.8,4.8,164,7.1
+veg pulao curry,455,10.7,3.4,9.4,794,2.9
+pasta grilled,331,14.5,16.3,50.1,895,18.1
+cheesecake curry,632,18.9,3.1,31.1,200,12.2
+cheesecake with rice,441,21,25.5,28.3,702,15
+halwa grilled,72,8.2,26.3,58.3,810,17.7
+halwa with rice,246,23.3,34.8,50,602,17.1
+aloo gobi,433,23.4,7.9,75,331,14.9
+hot dog with gravy,333,20.6,2.1,33.1,235,13.6
+upma,466,9.1,27.5,53.3,331,5.3
+steak roasted,149,9.6,1.1,27.3,115,12.2
+cheesecake masala,652,17.4,21,44.2,537,18.6
+dal fry roasted,398,13.5,28.9,13.8,810,10
+taco with gravy,739,16.2,14.4,53.5,635,19.4
+fried rice masala,624,39.4,3.4,60.3,592,7.4
+uttapam roasted,512,27.3,1.5,50.7,220,12.5
+lasagna grilled,475,39.8,1.3,77.9,619,14.9
+aloo gobi grilled,600,6.1,21.4,68.3,149,7.9
+chapati with rice,634,12.3,30.3,61.8,802,19.6
+burrito grilled,410,30.3,14.9,48.7,377,15.4
+fried rice with rice,730,35.5,33.6,61.4,375,10
+taco grilled,280,34.5,17.6,38.2,895,18.5
+chole with gravy,459,12.2,18.9,28.1,525,13.1
+french fries with rice,442,23.6,14.9,34.6,243,12.7
+grilled fish spicy,191,24.8,17.9,8.3,634,14.6
+chicken curry roasted,674,10.7,20.1,38.8,143,19
+chicken curry grilled,615,20.9,7.2,73.2,518,7.4
+aloo gobi with gravy,533,37.5,32.3,27.2,350,1.3
+chicken curry spicy,641,19,9,49.1,297,15.9
+pizza curry,706,5.3,21.3,27.8,213,4.9
+cheesecake with rice,57,30.2,24,33.7,582,19.9
+gulab jamun with rice,477,38.3,31,43.9,782,15.5
+omelette curry,781,1.9,17.1,58.6,349,16.2
+spring roll,422,16.6,32.5,51.1,500,8.6
+biryani with rice,199,34,26.6,47.2,860,2.2
+chole roasted,472,26.6,5.4,21,544,4.2
+samosa roasted,707,28.1,16.3,57.3,820,4.9
+palak paneer roasted,352,27.9,11.9,37.1,314,11.4
+steak,193,6.8,10.5,19.2,429,11.3
+waffle butter style,364,37.8,6,51.4,536,14.3
+french fries butter style,208,30,24.5,13.4,349,17.2
+palak paneer spicy,78,34.2,20.6,13.6,62,5.2
+cheesecake curry,579,16.8,21.8,15.3,402,12.9
+ramen curry,371,21.4,13.5,74.2,713,3.4
+sushi masala,229,19.9,13.6,54.2,116,6.8
+pav bhaji spicy,279,6.9,21.5,58.8,172,13
+vada pav masala,520,23.2,22.5,3,814,16.9
+chocolate cake curry,283,29.9,13,4.6,691,2
+veg fried rice curry,118,11.6,33.7,68,600,17.5
+caesar salad,507,23.1,9.1,22,807,3.7
+omelette spicy,283,27.9,16.2,5.1,673,5.3
+upma with rice,244,29.6,32.2,72.7,185,10.5
+paneer butter masala spicy,283,10.5,26.8,39.2,150,10.7
+chocolate cake,376,31.8,3,39.3,502,1.7
+mutton curry with rice,605,24,21.1,25.4,59,11.6
+biryani masala,708,8.6,28.3,49.9,517,19.8
+palak paneer grilled,665,11.6,22.3,27.6,544,10.3
+omelette butter style,320,34.8,9.1,23.5,624,10.1
+fried rice masala,164,39.1,33.1,40,376,17.9
+noodles masala,557,7.4,2.8,35.7,361,1.9
+ladoo roasted,703,27.8,28.9,17.1,161,15.3
+chapati butter style,563,12.9,26.9,38.8,751,6
+grilled fish spicy,634,27.2,11.7,17,455,15.7
+chole with gravy,383,38.3,34.3,53,857,8.3
+cheesecake butter style,284,37.4,16.8,68.8,360,7.4
+pav bhaji roasted,794,14.8,26.2,37.1,485,11.3
+croissant grilled,55,30.7,14.4,77.6,412,12.9
+poha masala,330,1.8,24.8,18.3,783,5.1
+rasgulla,379,17.7,13.7,45.5,806,4
+chapati curry,500,34.4,4.2,21,383,14.5
+cheesecake masala,97,31.5,14,76.9,773,9.7
+upma grilled,110,5,22.6,23.5,428,8.8
+uttapam with rice,533,6.2,26.4,27.3,843,14.6
+spring roll with gravy,204,24,20.3,45.8,498,4.9
+lasagna curry,726,11.2,18.8,24.7,72,2.8
+hot dog with rice,766,28.7,11.3,68.6,841,8.9
+chapati with gravy,378,19.3,16.4,28,743,19.4
+palak paneer butter style,668,30.2,1.3,11.3,470,8.5
+caesar salad masala,99,33.4,2.6,79.2,432,0.3
+halwa,566,35.1,11.8,44,339,11.5
+fried rice with rice,127,23,34.1,62.9,594,3.2
+noodles with rice,637,37,21.5,79.5,819,1.5
+french fries grilled,333,19.2,31.2,79.6,205,13
+idli with gravy,713,23.4,16.2,62.9,807,16.4
+halwa,461,23.4,0.7,66.6,69,0.2
+veg sandwich grilled,204,11.1,8.2,54.6,384,10.6
+omelette spicy,638,37.1,31.3,57.8,640,3.1
+hot dog with gravy,261,13,4,43.6,90,15.6
+taco roasted,120,13.8,11.4,19.9,263,4
+chole grilled,327,10.1,32.2,62.2,77,2.7
+ladoo with rice,434,2,30.4,68.6,263,7.6
+ladoo masala,458,8.7,27.1,48,177,1.9
+fish curry curry,642,29.3,4.7,61,173,18.8
+donut roasted,374,17.2,7.8,9.1,569,7.2
+palak paneer curry,164,37.9,1.1,31.6,480,8
+samosa roasted,419,37.9,29.4,35.9,717,6
+pancake with rice,716,26.1,13.9,38.8,331,14.6
+veg sandwich,194,34,6.6,2.7,581,3.1
+pancake masala,89,3.4,28.2,69.6,726,5.9
+grilled fish grilled,211,17.4,6.5,42.5,205,14.8
+caesar salad with gravy,423,35.3,4.3,14.7,559,4.1
+sandesh roasted,321,25.3,1.5,4,79,17.8
+veg pulao with gravy,467,2.8,13.5,48.7,587,3.4
+samosa,407,36,3.7,79.1,165,19.4
+pizza grilled,599,18.2,30.1,65.1,50,6.2
+burger butter style,181,13.6,19.1,76.6,734,14.3
+burger masala,634,8.7,8.1,12.1,196,4.5
+dosa with rice,784,16.7,31.1,10.2,281,5
+cheesecake butter style,386,28.7,16.4,48.1,579,11.5
+upma with gravy,385,17.5,23.3,47.2,85,15
+caesar salad grilled,697,2.9,7.3,16.2,196,12.7
+chocolate cake spicy,215,16.5,0.9,39.5,402,3.8
+spring roll grilled,512,39.7,16.1,22.5,500,2.4
+upma curry,395,14.2,31.3,21.9,876,17.4
+hot dog curry,517,26.9,23.5,28.7,581,5.3
+chocolate cake roasted,486,26,33.8,11.8,282,19.5
+biryani with rice,613,28.8,4.9,29.1,513,8.7
+dosa curry,236,16.5,33,79.9,249,2.8
+french fries spicy,67,8.7,26.2,43,848,3
+sushi curry,98,32.2,13,20,593,3.3
+chole with rice,746,7.5,22.4,50.2,819,14.3
+taco grilled,257,11.9,33.6,76,353,7.8
+sushi grilled,537,19.3,5.2,75.2,50,1.5
+waffle curry,734,13.2,32.3,49.8,118,1.2
+kheer with gravy,197,19.8,6,77.8,298,7.8
+chole grilled,450,24.1,9.1,29.3,281,19.3
+upma with gravy,461,5.8,26,75.7,205,4.1
+rajma butter style,385,1.4,4.5,26.3,155,15.4
+steak masala,287,26.8,10.8,11.7,810,12.2
+rajma with rice,787,14.3,9.9,79.1,440,16.8
+palak paneer with rice,691,19.2,20.7,70.3,758,17.3
+pasta butter style,280,21.4,3.6,59.1,663,17.3
+aloo gobi masala,768,38.6,15,51.8,838,5.6
+cheesecake butter style,307,26,11.8,54,307,19.7
+dosa,153,28.8,17.3,47.7,276,11.8
+salad butter style,156,39.9,29,40.1,671,16.7
+gulab jamun curry,733,15.9,21.3,48,862,12.9
+samosa with rice,170,38.7,8.7,47.2,776,18.1
+kheer grilled,785,30,12.5,63.5,521,11.5
+sushi,458,32.7,22.2,62.7,735,18.2
+chapati with gravy,74,25.6,11.8,24.8,472,16
+cheesecake masala,309,15,24.1,29.5,304,5.5
+chocolate cake,382,18.9,34.7,22.5,862,3.2
+burrito curry,713,13.6,14.3,29.2,885,3.4
+pasta with rice,391,14.7,19.1,64.8,283,6.3
+pav bhaji with rice,789,4.5,14.5,50.5,704,3.7
+gulab jamun spicy,321,34.4,17.2,28.3,498,17.9
+croissant with gravy,222,13.6,4.3,47.4,568,14
+burrito butter style,623,22,14.2,56.3,253,1.9
+waffle grilled,319,6.7,12.2,29.6,186,18.4
+samosa butter style,678,23.2,3.3,80,503,16.5
+aloo gobi curry,208,27,9.9,40.6,761,19.7
+aloo gobi spicy,500,26.3,8,3,299,19.3
+grilled fish masala,499,17.2,19.5,46.3,472,3.7
+sushi grilled,692,23.4,31.6,32.2,317,14.1
+rasgulla butter style,491,15.4,31.6,75.1,377,10.8
+idli with gravy,379,34.5,34.5,21.3,601,11.6
+samosa curry,775,19.6,11.3,65,668,4.6
+vada pav curry,279,19.1,20.3,6.1,683,8.8
+ramen grilled,116,38.2,6.4,45.7,622,13
+vada pav masala,773,6.8,24,7.1,786,5.5
+palak paneer,780,24.3,15.4,61.6,186,19.7
+chapati masala,367,22,23.8,27.8,633,16
+noodles grilled,197,30.9,34.3,47.8,56,19.4
+paneer butter masala roasted,651,5.7,34.2,49.9,592,8.3
+chole spicy,304,39.2,27.2,79.2,235,0.6
+pasta with rice,389,4.5,33.1,46.8,751,7.7
+kheer grilled,763,19.5,29.7,16.3,368,7.1
+waffle grilled,308,20.5,6.9,33.3,282,7
+omelette with rice,397,18.6,3.7,22.1,670,1.2
+burrito,749,15.6,6.3,77.2,591,0.3
+veg sandwich grilled,363,2.1,31.7,45.9,121,19.1
+mutton curry masala,236,21.9,34.2,9.6,749,18.3
+steak roasted,637,7.9,15.7,68,840,3.5
+rajma masala,81,25.3,32.8,71.3,862,18.8
+caesar salad butter style,348,5.2,24.1,48,221,18
+pasta spicy,667,7.1,21.7,28.3,515,18.6
+burrito grilled,508,37.8,23.6,7.1,302,7.3
+aloo gobi masala,242,32,1.9,6.6,541,16.2
+salad with rice,582,4.5,23.1,73.1,626,11.5
+taco curry,453,30.5,22.7,24,188,9
+mutton curry butter style,691,17.6,15.5,8.4,74,9.8
+veg sandwich curry,545,24.8,11.1,79.4,839,5.7
+french fries,590,33.4,7,9,651,15
+lasagna curry,227,26,26,43.7,98,19.3
+gulab jamun spicy,410,38.6,2.3,66.4,494,14.8
+sushi with gravy,570,15.5,24.6,73,151,9.1
+fish curry spicy,779,13.5,25.1,40.6,634,12.8
+dal fry,440,9,24.3,74.1,54,18.1
+salad roasted,231,39.5,29,31,461,0.9
+rajma spicy,686,27.1,30.9,35,634,14.2
+fried rice butter style,259,37.7,23,73.3,469,13.8
+kheer grilled,436,11.8,31.6,65.7,549,5.1
+dal fry grilled,92,28.1,16,53.7,278,1.4
+biryani with rice,212,36.2,17.4,16.3,385,3.3
+donut butter style,747,28.9,24.5,24.2,343,5.7
+lasagna butter style,161,30.7,14.1,71.1,256,19
+burrito masala,255,6,34.8,38.6,161,2.2
+veg pulao grilled,238,4.3,24.4,7.3,496,12.3
+ladoo with gravy,502,24.3,1.9,74.8,835,19.5
+hot dog spicy,792,13.4,20.1,76,399,17.2
+palak paneer with gravy,408,19,31.6,6.4,439,3.1
+uttapam curry,115,9.8,22.1,28.2,788,8.8
+ladoo with rice,301,24.5,10.4,14.6,610,19.3
+paneer butter masala with rice,751,3.5,18.4,3.4,787,3.4
+veg sandwich roasted,89,6.6,4.1,20.2,440,0.1
+paneer butter masala grilled,630,5.7,8.2,51,627,10.9
+chicken curry masala,635,26.1,10.2,50.1,510,18.2
+aloo gobi masala,677,10.8,34.3,51.7,540,18.4
+rajma masala,599,35.3,8.2,24.4,798,3.5
+gulab jamun butter style,214,15.4,1.2,64.8,197,0.9
+kheer curry,282,39.5,4.8,50.9,263,18.8
+kheer grilled,521,29.6,15.8,32.3,422,6.8
+salad grilled,186,29.2,7.6,18.9,245,11.4
+cheesecake roasted,524,22.4,26.9,33.8,709,6.1
+sandesh with gravy,531,5.2,23,25.4,843,17.4
+kheer,254,9.5,19.5,14.2,443,18.7
+halwa with gravy,503,1.9,7.6,46.3,226,5.5
+donut with gravy,706,16.7,27.5,17.4,471,6.3
+aloo gobi with gravy,548,13.3,32.7,49.8,802,12.6
+veg pulao with rice,116,4.3,0.8,69.3,104,6.6
+dosa roasted,415,8.9,5.7,18.6,117,7.3
+veg sandwich masala,536,14.2,6.5,25.7,871,11.2
+rajma with gravy,475,5.6,31.9,34,625,11
+burger butter style,756,34.1,9.1,10.8,200,18.2
+samosa,188,35.3,16.8,39.2,835,0.4
+pancake roasted,501,23.8,6.8,71.7,553,18.9
+lasagna roasted,397,39.5,31.1,7.4,188,12.5
+french fries grilled,203,5.3,32.8,76.9,251,19.2
+veg sandwich butter style,778,31.9,27.6,29.7,868,9.9
+grilled fish grilled,223,15.2,9.2,42,582,18.1
+chicken curry masala,376,36.3,2.3,20.6,363,5.3
+halwa roasted,91,11.6,34.8,53.2,725,1.6
+burrito,183,35,32.5,2.8,637,0.4
+gulab jamun spicy,531,15.8,1.7,54.4,763,7.5
+rasgulla curry,484,16.9,12.3,75.5,786,5.2
+mutton curry masala,338,11.4,32,73.7,136,16.1
+veg sandwich curry,166,1.9,4.9,61.4,298,1.5
+rasgulla with rice,207,23.3,8.7,8.8,127,0.2
+dal fry roasted,682,3.7,20.6,77.3,521,12.6
+veg fried rice with rice,677,5.8,24.8,17.6,813,18.5
+fish curry with rice,785,38.1,0.6,63.7,288,4.2
+waffle with rice,446,13.5,18.8,39.1,252,14.2
+pasta with gravy,530,12.2,23.8,69.5,112,8.9
+noodles,131,7.9,7.3,13.2,605,11.5
+mutton curry with rice,769,30.7,7,68.2,824,19.8
+chole grilled,700,33.6,10.7,34.2,705,5.7
+halwa butter style,403,29.7,18.8,53.1,749,5
+croissant with gravy,116,3.4,17.5,72.4,111,12.4
+spring roll grilled,131,27.3,31.5,36.8,812,13.5
+veg sandwich roasted,764,27.6,23.9,7.1,318,14.5
+veg sandwich masala,416,29.9,17.1,41,831,9.8
+taco spicy,283,23.9,2,29.5,526,17.6
+veg sandwich grilled,524,34.9,16.5,13.9,805,15
+kheer,192,31.7,13.7,69.9,202,8
+dal fry grilled,727,36.3,5.7,75.8,272,1.9
+sandesh masala,203,11.6,7.3,40.8,212,6.1
+burrito butter style,283,8.4,21.4,40.9,495,18.9
+chole masala,731,3.3,33.7,7.2,381,14.1
+steak butter style,194,10.2,33,64.7,476,9.8
+pav bhaji with gravy,396,25.6,24.1,35.5,174,12
+sushi butter style,399,29.3,28.3,69.4,428,11.3
+burger with rice,68,18.4,14.9,18.3,384,13.8
+veg sandwich masala,337,22.6,20.4,27.8,249,18
+veg sandwich spicy,775,24.1,8.7,65.9,550,11.3
+chicken curry roasted,573,35.3,13.8,13.6,379,1.6
+pasta masala,667,36.1,33.2,58.8,118,9
+hot dog spicy,332,28.8,13.1,62.7,535,4.9
+fried rice,385,14.9,21.9,45.8,852,5.5
+veg sandwich masala,371,24.6,19,66.3,711,3.8
+steak with rice,352,29.6,25.9,17.2,868,10.1
+aloo gobi grilled,483,28.3,29.9,25.3,259,2.9
+chicken curry,717,26.1,15,30.8,844,18.2
+rajma masala,690,15.9,5.9,36.6,371,2.2
+upma masala,332,8.7,21.4,24.2,650,2.6
+chicken curry with rice,103,34.8,19.6,30.8,372,16.6
+gulab jamun curry,76,25.5,22.8,32.9,384,12.3
+croissant,709,12,20,46.3,573,1.1
+waffle with gravy,558,3.5,2.8,13.8,585,3.3
+waffle spicy,144,30.4,34,28.4,472,6.9
+idli masala,460,22.3,18.6,52.1,455,13.9
+burrito with rice,262,18.5,4.5,73.1,317,4.5
+paneer butter masala curry,74,3,29.6,19.6,93,0.8
+croissant spicy,206,38.2,5.2,26.9,446,15.1
+salad grilled,69,20.9,10.5,3.8,781,13.9
+burrito with rice,91,8.8,1.7,19.9,553,0.1
+pancake with rice,645,35.4,18.1,66.7,456,4.3
+taco,692,30,10.2,45.4,573,7.8
+mutton curry butter style,392,8.6,31.5,32.6,716,5.7
+chicken curry masala,667,38.7,23.7,62.1,259,3.7
+veg pulao grilled,159,30,30.7,17.6,633,14.7
+pav bhaji spicy,657,32.9,13,6.2,691,4.6
+palak paneer spicy,573,1.9,0.9,66.7,391,4.1
+cheesecake grilled,787,13.8,34.5,48.9,219,18.4
+burger curry,661,12.1,34.5,68.9,304,1.6
+samosa,81,25.2,30.1,75.8,50,6.1
+gulab jamun with gravy,149,3.1,7.9,16.9,483,14.8
+rasgulla with rice,336,17.3,1.3,62.1,172,6
+palak paneer masala,259,5.7,22.5,76.3,861,0.6
+burger with gravy,64,5.4,25.5,37.5,643,13.9
+upma butter style,73,28.4,17.1,59.1,206,4.3
+sandesh grilled,80,2.4,15.4,38.3,229,19.5
+lasagna,722,3.5,27,23.9,338,14.4
+mutton curry butter style,74,27.2,33.7,16.7,756,9
+dal fry,626,33.6,15.5,76.3,550,15.8
+waffle,343,15.2,21.1,37.6,533,10.9
+rasgulla roasted,793,22.5,5.5,59.3,405,8.1
+ramen grilled,431,19.2,12.5,24.8,883,13.5
+pasta curry,467,15.1,15.4,49,190,6.7
+vada pav masala,511,30.4,30.2,14.8,93,6.9
+fried rice with gravy,663,14.3,22.3,60.1,867,11.5
+spring roll spicy,759,16.5,28.9,70.7,563,10.9
+sushi with rice,639,1.2,32.7,53.8,218,14.8
+french fries roasted,550,5.6,25.7,64.2,611,18.7
+sushi grilled,274,23.5,26.4,55.6,158,4.5
+omelette masala,209,33.5,31.4,16.7,50,17.9
+noodles with rice,557,6.6,3,76.1,297,15.1
+pav bhaji spicy,604,25.9,33.3,16.9,66,0.6
+biryani spicy,240,33.3,24,7.2,513,19
+halwa roasted,727,16.7,24.6,25.4,447,7.5
+pav bhaji grilled,684,24,17,50,92,13.6
+veg pulao masala,377,14.7,9.3,38.9,866,7.7
+taco with rice,482,27.9,21.9,29.4,751,9.8
+chicken curry grilled,89,38.5,26.7,8.8,308,10.9
+dosa spicy,791,33.4,22.3,9.3,438,15
+aloo gobi masala,85,13.6,19.6,56.9,512,4.3
+kheer with rice,60,27.7,21,54.7,78,18.7
+ladoo with rice,564,8.1,10,46.1,870,18.5
+omelette,309,23.8,24.6,40.3,512,5.9
+chole,347,24.4,15.2,55.6,128,4
+pasta spicy,55,16.1,26.2,53,230,15.4
+veg pulao butter style,237,9.7,30.4,47.5,555,4.6
+ladoo with rice,153,7.4,5.1,78.3,669,11.3
+ladoo masala,425,32,15.3,57.3,760,7.4
+taco with rice,478,19.5,10.1,45.5,482,1.3
+dosa butter style,730,14.9,14.3,73.7,190,2.4
+chole with rice,634,8.3,7.3,53.5,609,7.5
+palak paneer masala,118,38.9,23.1,47.4,168,11.2
+paratha spicy,200,12.7,26.3,32.5,430,1.2
+chocolate cake,165,21.5,9.7,43.4,360,17.6
+poha roasted,299,34.6,28.1,16.7,536,9.6
+chapati with rice,226,16.1,22.4,44.2,873,1.4
+salad with gravy,572,6.7,26.7,39.3,124,11.3
+aloo gobi grilled,690,15.1,8.3,22.5,111,15
+veg pulao roasted,454,2.1,23.7,74.6,450,9
+paratha with gravy,540,25,27.8,71.3,711,17.4
+fried rice with gravy,297,24.4,10.4,62.3,493,12
+kheer with rice,625,4.3,31.3,13.4,706,0.8
+upma grilled,337,19.1,28.3,73.5,360,16.7
+steak roasted,365,34.4,16.7,40,825,17.4
+pancake curry,748,24.6,23.3,46.8,530,6.7
+pancake masala,400,21.8,21.8,6.9,694,5.4
+upma butter style,658,21,11.3,72.7,295,11.3
+vada pav butter style,246,33.2,18.4,34.1,320,12
+salad spicy,677,35.7,5.3,62.1,352,3.8
+french fries roasted,779,22.2,11.6,64.2,645,10.4
+biryani butter style,703,10.6,21.1,51.4,395,3.7
+omelette masala,433,10.6,17.2,23.1,631,9.2
+veg fried rice with gravy,310,24.6,9.2,77.4,882,11
+sandesh,118,8.4,32.7,74.4,515,18.7
+burrito butter style,573,23.1,7.4,6,487,12.6
+pasta with rice,537,18,11.3,12.9,175,7.2
+caesar salad,92,34,10.1,44.8,324,2.5
+samosa grilled,259,2.6,23.3,6.7,164,6.8
+grilled fish butter style,341,17.8,8.5,50.2,634,15
+burrito roasted,292,6.9,19.6,26.7,275,3.4
+spring roll grilled,258,22.1,1.1,14.5,634,14.8
+upma masala,177,4.7,29.7,19.2,520,12.2
+fish curry spicy,336,5.2,8.7,26.1,643,17.2
+gulab jamun masala,268,10.1,29.7,33.9,504,8.9
+donut grilled,679,30.3,1.3,61.7,260,17.6
+pasta grilled,586,14.3,1.2,41.6,447,16.8
+steak spicy,431,6.6,3.2,67.3,749,7.6
+chocolate cake grilled,262,9.5,12.7,23.4,782,5.8
+paratha grilled,664,35.2,33.6,55.5,626,4.9
+pancake with rice,513,28.8,1.3,46.6,418,7.6
+pasta grilled,791,18.4,15.1,36.1,406,4.6
+rasgulla butter style,540,7.2,8.1,47.7,579,12
+caesar salad spicy,87,39.2,13.1,61.3,142,14.1
+chole with rice,680,28.1,2.2,8.2,311,9.1
+uttapam with gravy,496,11.9,32.1,19.9,369,3.3
+idli spicy,144,25.2,20.3,63.1,808,3.5
+burrito masala,483,35.9,8.7,65,250,12.1
+idli with rice,153,11.5,27.5,43.6,847,9.3
+croissant roasted,790,8,18.9,16.6,855,0.2
+chole butter style,575,32.7,17.8,71.8,453,2.7
+paneer butter masala masala,209,34,8.8,49.5,426,11.5
+upma masala,301,18.7,25,57.6,215,12.8
+croissant,118,39.3,5.2,24.4,591,16
+french fries grilled,613,22.1,14.4,43,712,18.9
+vada pav grilled,307,21.4,14.6,41.2,561,2.5
+veg pulao spicy,125,24.4,13.2,25.3,668,18.1
+gulab jamun grilled,356,15.6,11.4,17.5,66,4.3
+hot dog with gravy,510,34.7,27.8,60.4,714,15.9
+sandesh spicy,195,1.6,8.3,36.2,548,8
+waffle masala,430,35.4,16.5,34.4,102,4.9
+rajma with rice,352,15.6,12.6,72.9,719,17.4
+idli butter style,413,33,19.5,5.2,540,1.4
+veg fried rice spicy,367,37,6.2,79.4,199,14.9
+burrito butter style,111,2,8,42.6,74,9
+veg fried rice masala,405,25.2,10.3,6,579,11.7
+ladoo masala,493,30.8,1.7,62.8,796,15
+noodles with rice,207,37.4,13.5,53.5,500,14.6
+fried rice butter style,197,6.5,32.1,9.3,443,5.5
+paratha,95,12.8,33.4,17.2,632,3.9
+caesar salad with gravy,487,22.3,9.3,73.5,50,19.8
+chole,321,29.4,27.7,19.1,219,18.5
+pasta with rice,131,27.1,28.5,28.7,795,19.6
+burger butter style,640,22.8,31.2,65.5,388,12.6
+veg sandwich curry,209,27,29.3,48,748,5.6
+steak spicy,281,32.8,15.5,23.2,571,6
+cheesecake grilled,102,38.1,10.9,69.3,159,16.5
+burrito spicy,274,35.3,9.1,72.6,150,13.9
+noodles roasted,472,30,15,27.8,133,4.8
+grilled fish masala,728,3.6,11.3,71.4,496,8.1
+halwa with gravy,474,19.5,1.6,75.1,171,6.2
+pasta masala,455,23.9,14.5,68.3,343,4.9
+caesar salad with gravy,394,7.2,11.8,31.4,134,2
+dosa,203,22.1,17.5,9.2,862,16.2
+omelette with gravy,102,1.1,6.6,12.4,425,13.6
+spring roll roasted,732,23.3,1.9,71.6,388,2
+ramen with rice,90,25,28.8,17,224,17.9
+spring roll masala,160,11.4,10.6,67.3,123,16.6
+uttapam with gravy,116,19,29.9,14.3,844,14
+samosa masala,671,9.7,10.3,32.7,396,13.3
+pancake masala,513,15,18.1,24.9,772,16.3
+kheer spicy,366,27,7.8,38,770,3.1
+dosa,651,35.1,5.6,79.9,179,3
+idli butter style,390,27.8,20.5,58.1,495,8.2
+omelette curry,796,23.9,32.8,18.4,534,13.1
+rasgulla with gravy,450,8.5,2.8,4.4,872,5
+fish curry masala,524,26.7,14.2,57.3,381,9
+spring roll roasted,774,17.5,11.4,73.4,630,17.4
+fish curry,218,38.2,14.8,40,392,3
+poha spicy,575,24.6,33.5,72.8,788,3.6
+veg pulao,696,15.1,12.3,50,395,0.1
+burger curry,256,9.2,12,53.4,804,14.9
+upma curry,450,35.7,34.8,49.8,676,3.9
+hot dog,515,38.6,20.9,24.6,823,9.1
+uttapam roasted,68,16.9,22.1,63.8,535,16.6
+kheer masala,673,23.3,32.3,67.1,278,9
+pav bhaji,284,27.1,20.5,32.8,54,10.6
+veg pulao spicy,510,10.3,0.6,5.7,127,16
+upma curry,609,37.7,1.1,69.7,800,15.9
+fried rice butter style,664,26.9,17.6,47.3,596,13.2
+uttapam with rice,290,37.1,13.9,58.6,231,10.9
+mutton curry,751,17.8,11.8,21.2,541,0.4
+poha butter style,223,26.6,23.7,34.4,486,4.1
+chole roasted,149,30.8,10.5,79.8,758,11
+idli with rice,209,35.1,29.9,2.3,295,1.3
+hot dog butter style,233,5.4,16.1,11.5,834,16.7
+taco masala,573,5.8,23.5,23.7,135,7.1
+dosa roasted,230,16.1,7,75.7,792,0.4
+grilled fish with rice,114,7.3,12.3,42.7,756,10.7
+burger roasted,80,14.3,13.9,61,156,16.1
+hot dog grilled,267,7.5,21.9,39.7,650,15
+idli spicy,722,37.4,27.4,45.5,518,7.7
+omelette roasted,253,36.1,1.8,16.7,634,7.1
+salad roasted,714,14.2,26.4,2.6,372,17.2
+dosa with gravy,148,24.2,19.9,11.1,189,9.5
+burrito curry,793,30.7,4.6,65.2,855,16.7
+veg sandwich spicy,369,21.9,15.2,5,159,1.1
+pav bhaji with gravy,762,11.1,13.6,13.9,398,17
+idli curry,422,3.9,11.1,25.4,73,0.5
+uttapam roasted,239,28.8,30.5,74.7,667,12
+samosa roasted,166,4.7,9.6,28,176,3.7
+chapati with rice,287,2.9,11.2,61.3,822,10.8
+dosa curry,641,34.9,19.3,72.7,723,6
+sandesh,369,36.8,15,53.3,325,14.8
+poha with rice,146,38,20.8,10.3,538,0.9
+caesar salad roasted,465,22.1,9.6,48.1,624,17.9
+aloo gobi with rice,392,7.6,22.9,46.4,156,12.6
+chicken curry masala,273,29.4,4.9,59.6,891,17.3
+noodles spicy,467,1.2,18.5,23.3,863,14.6
+mutton curry masala,610,10.3,15.3,49.8,447,3.8
+sushi butter style,402,6.3,34.1,34.1,642,5.8
+aloo gobi with rice,773,17.4,22.9,40.8,167,8.1
+mutton curry butter style,757,6,6.9,52,172,19.3
+aloo gobi with gravy,778,2.6,34.9,60.1,798,1.4
+sandesh with gravy,273,11.8,4.4,2.2,265,14.3
+pancake,473,5.2,7.6,13.3,791,13
+biryani roasted,382,39.1,13.6,42.5,331,8.9
+mutton curry with gravy,261,16.2,7,53.9,728,4.9
+pasta butter style,497,2.9,0.6,38.2,112,15.6
+paneer butter masala masala,586,12.3,14.8,70.7,194,5.7
+fish curry grilled,64,19.5,26.8,7.1,515,7
+omelette spicy,510,8.8,30.3,67.5,449,5.4
+burger spicy,498,36.3,1.1,20.3,547,7.7
+burrito curry,707,37.4,4.3,58.3,584,5.1
+samosa butter style,724,21.1,11.2,33.5,114,11.3
+samosa spicy,339,10.8,8.9,76.7,619,17.1
+lasagna curry,237,25.5,34.2,2.3,70,6.5
+pancake curry,479,23.2,0.6,17.1,161,14.7
+cheesecake grilled,307,28.1,9.9,17.6,461,13.4
+steak roasted,148,15.8,22,71.4,382,0.9
+veg fried rice roasted,532,30.6,18.9,40.5,491,19.2
+chicken curry with rice,155,23,5.2,34,94,4.1
+kheer curry,124,5,34.6,44.8,785,2.7
+donut spicy,273,15.5,1.8,2.9,651,8.2
+potato chips (plain salted),536,7,34,53,540,0.5
+banana chips,520,2,33,58,320,18
+masala chips,550,6,35,55,620,2
+sweet potato chips,490,4,27,58,450,5
+tapioca chips,520,2,32,60,350,1
+corn chips,510,6,30,57,520,1
+nachos (plain),490,7,25,62,450,2
+tortilla chips,505,6,27,60,470,1
+prawn crackers,510,5,28,55,680,0
+sev (indian snack),560,10,38,45,580,1
+bhujia,540,11,36,46,600,1
+murukku,520,8,32,54,550,0
+mixture (south indian),550,9,35,50,620,2
+aloo bhujia,520,8,34,50,600,1
+french fries,365,4,17,48,210,0
